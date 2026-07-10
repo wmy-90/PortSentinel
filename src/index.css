@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Visible keyboard focus on every interactive element (custom buttons and
+     chips have no borders, so the UA default ring is easy to lose). Palette
+     primary per mode; mouse clicks stay ring-free via :focus-visible. */
+  :focus-visible {
+    outline: 2px solid #2a78d6;
+    outline-offset: 2px;
+  }
+  .dark :focus-visible {
+    outline-color: #3987e5;
+  }
+}
